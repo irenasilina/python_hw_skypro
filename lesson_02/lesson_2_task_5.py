@@ -1,5 +1,5 @@
 def month_to_season(month_number: int) -> str:
-    if month_number >= 12:
+    if month_number > 12:
         return 'incorrect month number'
     if month_number <= 2 or month_number == 12:
         return 'зима'
