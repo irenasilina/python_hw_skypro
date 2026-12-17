@@ -1,0 +1,15 @@
+ID: BUG-01
+Заголовок: Метод contains() позволяет задать пустой символ для поиска / возвращает True при передаче пустого символа для поиска (symbol="")
+Предусловие: Импортирован класс StringUtils, создан экземпляр string_utils_t = StringUtils()
+Шаги:
+	1. вызван метод string_utils.contains("December", "")
+Фактический результат: Метод возвращает True
+(test_string_utils.py::test_contains_negative[December-] FAILED
+FAILED test_string_utils.py::test_contains_negative[December-] - AssertionError: assert True is False)
+Ожидаемый результат: Метод возвращает исключение ValueError, так как символ для поиска не задан (пустой)
+Серьёзность: Низкая
+
+
+
+
+
